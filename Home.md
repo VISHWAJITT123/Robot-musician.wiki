@@ -33,6 +33,7 @@ PCC TABLES:
 Problem defination version 1.1
 
 To design a robotic drum  which is portable used within house  and for professionals.
+
 |Score|Constraints|Budget|size|audio range|time|
 |-----|-----------|------|----|-----------|----|
 |   3 |Budget     | -    |  1 |  1        | 1  | 
