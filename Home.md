@@ -30,6 +30,12 @@ PCC TABLES:
 |  1  |PLACE             |       0          |    0   |  -  | 1 |
 |  0  |AGE               |       0          |    0   |  0  | - | 
 
+Rank:
+1. Instrument to play
+1. portable
+1. place
+1. age
+
 Problem defination version 1.1
 
 To design a robotic drum  which is portable used within house  and for professionals.
@@ -41,16 +47,26 @@ To design a robotic drum  which is portable used within house  and for professio
 |   1 |AudioRange |  0   |  1 |   -       | 0  | 
 |   2 |time       |  0   |  1 |  1        | -  |
 
+1. Rank
+1. Budget
+1. time
+1. Audio range
+1. size
+
 Problem defination version 1.2
 
 To design a robotic drum which is portable and small in size and audible around 2 meters used by professionals in a given time and budget constraint. 
 
 |Score|Functions   |wireless|no.of sticks|range|
 |-----|------------|--------|------------|-----|
-|     |wireless    |    -   |     1      |  1  |
-|     |no.of sticks|   0    |    -       |  1  | 
-|     |range       |   0    |    0       |  -  | 
+|  2  |wireless    |    -   |     1      |  1  |
+|  1  |no.of sticks|   0    |    -       |  1  | 
+|  0  |range       |   0    |    0       |  -  | 
 
+Rank:
+wireless
+number of sticks
+range
 
 Problem defination version 1.3
 
