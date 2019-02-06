@@ -1,7 +1,12 @@
 # ROBOT MUSICIAN
 ## Case study
-1. Need Statement:"ROBOT MUSICIAN"
-1. User:Professionals
+ 1. Need Statement:"ROBOT MUSICIAN"
+
+1.  Designers: Vishwajitt S Kamat, Sunil S Vijapur
+
+1.  client: vinay sir
+
+1.  User:Professionals
 
 
 |Questions such as                                                     |Answers     |objective/constraint/function|                       
@@ -10,7 +15,7 @@
 |Do you want the product to be portable?                              |YES|O|                       
 |where do you want to use it?                                         |Indoor |O|
 |For which need do you want the product to be designed?               | professional |O|
-|At what height do you want to keep the product|It should be around 3 m|O|
+
 |What is the budget for the robot?                                    | 4000 rupees|C|
 |What should be the size of the product?                              | 40cm in length 20 cm in width 20 cm in height              |C|
 |What audio range do you want?                                        |2 m radius|C|
@@ -19,7 +24,8 @@
 |Do you want a wireless controls?                                     | yes|F|
 |what type of beats do you want?                                      |want 2 beats(two instruments played at once) |F|
 |What should be the range from which the robot can be controlled? |   5 m radius                   |F|
- 
+|Do you want to control the volume of the robot | yes|F|
+|Do you want to control speed of the beat|yes|F|
 
 PCC TABLES:
 
