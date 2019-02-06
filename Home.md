@@ -15,7 +15,6 @@
 |Do you want the product to be portable?                              |YES|O|                       
 |where do you want to use it?                                         |Indoor |O|
 |For which need do you want the product to be designed?               | professional |O|
-
 |What is the budget for the robot?                                    | 4000 rupees|C|
 |What should be the size of the product?                              | 40cm in length 20 cm in width 20 cm in height              |C|
 |What audio range do you want?                                        |2 m radius|C|
